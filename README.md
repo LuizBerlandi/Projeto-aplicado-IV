@@ -31,4 +31,7 @@ O tema está alinhado ao **ODS 16 — Paz, Justiça e Instituições Fortes**, d
 - [x] **Etapa 1:** formação do grupo, definição do tema, escolha da base de dados, documentação inicial
 - [x] **Etapa 2:** caracterização dos componentes da série temporal e pipeline de investigação
 - [x] **Etapa 3:** modelagem, implementação e avaliação de modelos preditivos
-- [ ] **Etapa 4:** análise crítica, apresentação final e documentação dos resultados
+- [x] **Etapa 4:** análise crítica, apresentação final e documentação dos resultados
+
+## Link da apresentação
+https://youtu.be/OrIYg5GcyY8
